@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sanchi – AI & ML Engineer | Portfolio" />
+  <title>Sanchi | AI & ML Engineer</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ─── CURSOR ─────────────────────────────────────────────── -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  <!-- ─── LOADER ─────────────────────────────────────────────── -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-ring"></div>
+      <div class="loader-text">INITIALIZING<span class="blink">_</span></div>
+    </div>
+  </div>
+
+  <!-- ─── BACKGROUND CANVAS ──────────────────────────────────── -->
+  <canvas id="neuralCanvas"></canvas>
+
+  <!-- ─── NAVBAR ─────────────────────────────────────────────── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-bracket">&lt;</span>SANCHI<span class="logo-bracket">/&gt;</span>
+    </div>
+
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero" class="nav-link" data-text="HOME">HOME</a></li>
+      <li><a href="#about" class="nav-link" data-text="ABOUT">ABOUT</a></li>
+      <li><a href="#skills" class="nav-link" data-text="SKILLS">SKILLS</a></li>
+      <li><a href="#projects" class="nav-link" data-text="PROJECTS">PROJECTS</a></li>
+      <li><a href="#contact" class="nav-link" data-text="CONTACT">CONTACT</a></li>
+    </ul>
+  </nav>
+
+  <!-- ─── HERO ───────────────────────────────────────────────── -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <p class="hero-pre reveal-up delay-1">
+        <span class="tag">&lt;AI_ENGINEER /&gt;</span>
+      </p>
+      <h1 class="hero-name reveal-up delay-2">
+        <span class="name-line">SANCHI</span>
+      </h1>
+      <p class="hero-subtitle reveal-up delay-3">
+        <span id="typedText"></span><span class="cursor-blink">|</span>
+      </p>
+      <p class="hero-university reveal-up delay-4">
+        📍 MRIIRS, Sector 42, Faridabad
+      </p>
+      <div class="hero-cta reveal-up delay-5">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+    </div>
+
+    <!-- Floating glitch badge -->
+    <div class="hero-badge reveal-right delay-3">
+      <div class="badge-ring"></div>
+      <div class="badge-content">
+        <span class="badge-label">Specialization</span>
+        <span class="badge-value">AI & ML</span>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>SCROLL</span>
+    </div>
+  </section>
+
+  <!-- ─── ABOUT ──────────────────────────────────────────────── -->
+  <section class="section about" id="about">
+    <div class="section-header reveal-up">
+      <span class="section-number">01</span>
+      <h2 class="section-title">ABOUT <span class="highlight">ME</span></h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-image-wrap reveal-left">
+        <div class="about-avatar">
+          <div class="avatar-hex">
+            <div class="avatar-inner">
+              <span class="avatar-initials">S</span>
+              <div class="avatar-glow"></div>
+            </div>
+          </div>
+          <div class="avatar-ring ring-1"></div>
+          <div class="avatar-ring ring-2"></div>
+          <div class="avatar-ring ring-3"></div>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card">
+            <span class="stat-number" data-target="2">0</span>+
+            <span class="stat-label">Years Learning</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-target="10">0</span>+
+            <span class="stat-label">Projects Built</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-target="5">0</span>+
+            <span class="stat-label">Tech Stacks</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-text reveal-right">
+        <p class="about-intro">
+          Hello! I'm <strong>Sanchi</strong>, a passionate B.Tech student specializing in
+          <em>Artificial Intelligence & Machine Learning</em> at Manav Rachna International
+          Institute of Research & Studies (MRIIRS), Faridabad.
+        </p>
+        <p>
+          I thrive on transforming complex problems into elegant, data-driven solutions.
+          My journey spans machine learning model development, clean code architecture,
+          and building real-world applications that bridge the gap between AI research
+          and practical use.
+        </p>
+        <p>
+          When I'm not training models or writing algorithms, I'm exploring the latest
+          advances in deep learning and contributing to collaborative coding projects.
+        </p>
+        <div class="about-tags">
+          <span class="tag-pill">🤖 Machine Learning</span>
+          <span class="tag-pill">🧠 Deep Learning</span>
+          <span class="tag-pill">🐍 Python</span>
+          <span class="tag-pill">📊 Data Science</span>
+          <span class="tag-pill">🔧 Problem Solver</span>
+          <span class="tag-pill">🌐 Web Dev</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SKILLS ─────────────────────────────────────────────── -->
+  <section class="section skills" id="skills">
+    <div class="section-header reveal-up">
+      <span class="section-number">02</span>
+      <h2 class="section-title">CORE <span class="highlight">SKILLS</span></h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="skills-container">
+
+      <!-- Technical Skills -->
+      <div class="skills-col reveal-left">
+        <h3 class="skills-cat">Technical Skills</h3>
+        <div class="skill-bar-wrap">
+          <div class="skill-info"><span>Python</span><span class="skill-pct">90%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-info"><span>Machine Learning</span><span class="skill-pct">82%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-info"><span>Deep Learning / Neural Nets</span><span class="skill-pct">75%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-info"><span>HTML / CSS / JavaScript</span><span class="skill-pct">85%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-info"><span>Data Analysis (Pandas, NumPy)</span><span class="skill-pct">80%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+        </div>
+      </div>
+
+      <!-- Soft + Tools -->
+      <div class="skills-col reveal-right">
+        <h3 class="skills-cat">Tools & Competencies</h3>
+
+        <div class="competency-grid">
+          <div class="comp-card">
+            <div class="comp-icon">🧩</div>
+            <h4>Problem Solving</h4>
+            <p>Breaking down complex challenges into logical, step-by-step solutions.</p>
+          </div>
+          <div class="comp-card">
+            <div class="comp-icon">🌿</div>
+            <h4>Version Control</h4>
+            <p>Proficient with Git & GitHub — branching, merging, pull requests & CI.</p>
+          </div>
+          <div class="comp-card">
+            <div class="comp-icon">⚡</div>
+            <h4>TensorFlow / Keras</h4>
+            <p>Building and deploying neural networks for classification & regression.</p>
+          </div>
+          <div class="comp-card">
+            <div class="comp-icon">📦</div>
+            <h4>Scikit-learn</h4>
+            <p>End-to-end ML pipelines, model evaluation, and feature engineering.</p>
+          </div>
+          <div class="comp-card">
+            <div class="comp-icon">🗃️</div>
+            <h4>SQL & Databases</h4>
+            <p>Querying, joining, and optimizing relational data structures.</p>
+          </div>
+          <div class="comp-card">
+            <div class="comp-icon">🐳</div>
+            <h4>Linux / CLI</h4>
+            <p>Comfortable working in terminal environments and shell scripting.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ─── PROJECTS ───────────────────────────────────────────── -->
+  <section class="section projects" id="projects">
+    <div class="section-header reveal-up">
+      <span class="section-number">03</span>
+      <h2 class="section-title">FEATURED <span class="highlight">PROJECTS</span></h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="projects-grid">
+
+      <article class="project-card reveal-up delay-1">
+        <div class="card-glow"></div>
+        <div class="card-header">
+          <span class="card-number">01</span>
+          <div class="card-links">
+            <a href="#" class="icon-link" title="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.38.6.1.82-.26.82-.58v-2.03c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02.01 2.04.14 3 .4 2.28-1.55 3.3-1.23 3.3-1.23.66 1.65.25 2.87.12 3.17.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            </a>
+            <a href="#" class="icon-link" title="Live Demo">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+          </div>
+        </div>
+        <h3 class="card-title">Sentiment Analysis Engine</h3>
+        <p class="card-desc">NLP-powered sentiment classifier trained on movie reviews using LSTM networks. Achieves 94% accuracy with real-time prediction API built in Flask.</p>
+        <div class="card-tech">
+          <span>Python</span><span>TensorFlow</span><span>Flask</span><span>NLTK</span>
+        </div>
+      </article>
+
+      <article class="project-card reveal-up delay-2">
+        <div class="card-glow"></div>
+        <div class="card-header">
+          <span class="card-number">02</span>
+          <div class="card-links">
+            <a href="#" class="icon-link" title="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.38.6.1.82-.26.82-.58v-2.03c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02.01 2.04.14 3 .4 2.28-1.55 3.3-1.23 3.3-1.23.66 1.65.25 2.87.12 3.17.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            </a>
+            <a href="#" class="icon-link" title="Live Demo">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 0-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+          </div>
+        </div>
+        <h3 class="card-title">House Price Predictor</h3>
+        <p class="card-desc">End-to-end regression pipeline using Random Forest & XGBoost with feature engineering, hyperparameter tuning, and an interactive Streamlit dashboard.</p>
+        <div class="card-tech">
+          <span>Python</span><span>Scikit-learn</span><span>XGBoost</span><span>Streamlit</span>
+        </div>
+      </article>
+
+      <article class="project-card reveal-up delay-3">
+        <div class="card-glow"></div>
+        <div class="card-header">
+          <span class="card-number">03</span>
+          <div class="card-links">
+            <a href="#" class="icon-link" title="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.38.6.1.82-.26.82-.58v-2.03c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02.01 2.04.14 3 .4 2.28-1.55 3.3-1.23 3.3-1.23.66 1.65.25 2.87.12 3.17.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            </a>
+            <a href="#" class="icon-link" title="Live Demo">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+          </div>
+        </div>
+        <h3 class="card-title">Image Classifier CNN</h3>
+        <p class="card-desc">Convolutional Neural Network trained on CIFAR-10, achieving 87% test accuracy. Features custom data augmentation and Grad-CAM visualization for explainability.</p>
+        <div class="card-tech">
+          <span>Python</span><span>Keras</span><span>OpenCV</span><span>Matplotlib</span>
+        </div>
+      </article>
+
+      <article class="project-card reveal-up delay-4">
+        <div class="card-glow"></div>
+        <div class="card-header">
+          <span class="card-number">04</span>
+          <div class="card-links">
+            <a href="#" class="icon-link" title="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.38.6.1.82-.26.82-.58v-2.03c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02.01 2.04.14 3 .4 2.28-1.55 3.3-1.23 3.3-1.23.66 1.65.25 2.87.12 3.17.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            </a>
+            <a href="#" class="icon-link" title="Live Demo">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+          </div>
+        </div>
+        <h3 class="card-title">Personal Portfolio v1</h3>
+        <p class="card-desc">This very site! Responsive multi-section portfolio with animated neural-network canvas, scroll-triggered reveals, custom cursor, and zero dependencies.</p>
+        <div class="card-tech">
+          <span>HTML5</span><span>CSS3</span><span>Vanilla JS</span><span>Canvas API</span>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ─── CONTACT ────────────────────────────────────────────── -->
+  <section class="section contact" id="contact">
+    <div class="section-header reveal-up">
+      <span class="section-number">04</span>
+      <h2 class="section-title">GET IN <span class="highlight">TOUCH</span></h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="contact-wrap">
+
+      <div class="contact-info reveal-left">
+        <p class="contact-blurb">
+          I'm always open to interesting projects, collaborations, and new opportunities.
+          Whether it's an AI challenge or a dev project — drop me a message!
+        </p>
+        <ul class="contact-list">
+          <li class="contact-item">
+            <span class="contact-icon">📞</span>
+            <div>
+              <span class="contact-label">Phone</span>
+              <a href="tel:+917827913681" class="contact-value">+91 78279 13681</a>
+            </div>
+          </li>
+          <li class="contact-item">
+            <span class="contact-icon">✉️</span>
+            <div>
+              <span class="contact-label">Email</span>
+              <a href="mailto:sanchi@example.com" class="contact-value">sanchi@example.com</a>
+            </div>
+          </li>
+          <li class="contact-item">
+            <span class="contact-icon">📍</span>
+            <div>
+              <span class="contact-label">Location</span>
+              <span class="contact-value">Faridabad, Haryana, India</span>
+            </div>
+          </li>
+          <li class="contact-item">
+            <span class="contact-icon">🎓</span>
+            <div>
+              <span class="contact-label">University</span>
+              <span class="contact-value">MRIIRS – Sector 42, Faridabad</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <form class="contact-form reveal-right" id="contactForm" novalidate>
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" placeholder="John Doe" autocomplete="off" />
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="john@example.com" autocomplete="off" />
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" placeholder="Tell me about your project..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">
+          <span>SEND MESSAGE</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+        </button>
+        <div class="form-success" id="formSuccess">
+          ✅ Message sent! I'll get back to you soon.
+        </div>
+      </form>
+
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─────────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>Crafted with 💙 by <strong>Sanchi</strong> · MRIIRS · AI &amp; ML</p>
+      <p class="footer-sub">© <span id="year"></span> All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
